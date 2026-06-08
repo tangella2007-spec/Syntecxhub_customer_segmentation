@@ -1,0 +1,201 @@
+CustomerID,Gender,Age,Annual_Income_k,Spending_Score,Cluster,Segment
+1,Male,28,25,99,3,Careful Spenders
+2,Female,34,26,91,3,Careful Spenders
+3,Female,25,27,93,3,Careful Spenders
+4,Female,21,26,87,3,Careful Spenders
+5,Male,23,28,90,3,Careful Spenders
+6,Male,25,16,67,3,Careful Spenders
+7,Male,20,33,98,3,Careful Spenders
+8,Female,33,32,85,3,Careful Spenders
+9,Female,20,17,93,3,Careful Spenders
+10,Female,31,37,62,1,Young Explorers
+11,Male,19,31,71,3,Careful Spenders
+12,Female,20,22,60,3,Careful Spenders
+13,Female,33,24,64,3,Careful Spenders
+14,Male,26,16,89,3,Careful Spenders
+15,Male,21,33,89,3,Careful Spenders
+16,Male,18,23,76,3,Careful Spenders
+17,Male,21,21,82,3,Careful Spenders
+18,Female,18,18,74,3,Careful Spenders
+19,Male,31,35,96,3,Careful Spenders
+20,Male,33,32,80,3,Careful Spenders
+21,Female,25,27,73,3,Careful Spenders
+22,Male,24,25,61,3,Careful Spenders
+23,Male,20,38,70,3,Careful Spenders
+24,Male,34,18,98,3,Careful Spenders
+25,Female,18,39,97,3,Careful Spenders
+26,Female,33,35,93,3,Careful Spenders
+27,Male,29,39,97,3,Careful Spenders
+28,Female,31,18,93,3,Careful Spenders
+29,Female,23,24,77,3,Careful Spenders
+30,Male,23,19,89,3,Careful Spenders
+31,Female,30,23,74,3,Careful Spenders
+32,Male,25,38,86,3,Careful Spenders
+33,Male,19,17,93,3,Careful Spenders
+34,Female,18,31,97,3,Careful Spenders
+35,Female,32,17,92,3,Careful Spenders
+36,Female,18,30,83,3,Careful Spenders
+37,Male,22,18,74,3,Careful Spenders
+38,Male,33,32,89,3,Careful Spenders
+39,Female,21,31,76,3,Careful Spenders
+40,Female,20,21,64,3,Careful Spenders
+41,Male,34,71,68,1,Young Explorers
+42,Female,34,63,43,1,Young Explorers
+43,Male,29,62,49,1,Young Explorers
+44,Female,31,71,63,1,Young Explorers
+45,Male,23,51,56,1,Young Explorers
+46,Female,20,52,49,1,Young Explorers
+47,Male,26,62,56,1,Young Explorers
+48,Female,22,64,67,1,Young Explorers
+49,Female,34,74,59,1,Young Explorers
+50,Male,31,69,63,1,Young Explorers
+51,Female,20,56,44,1,Young Explorers
+52,Female,18,59,41,1,Young Explorers
+53,Female,18,64,45,1,Young Explorers
+54,Female,20,61,60,1,Young Explorers
+55,Female,27,52,41,1,Young Explorers
+56,Female,20,58,52,1,Young Explorers
+57,Male,25,51,69,1,Young Explorers
+58,Male,31,58,50,1,Young Explorers
+59,Male,32,51,50,1,Young Explorers
+60,Male,19,48,55,1,Young Explorers
+61,Male,27,46,50,1,Young Explorers
+62,Male,19,67,58,1,Young Explorers
+63,Female,34,53,54,1,Young Explorers
+64,Male,25,70,64,1,Young Explorers
+65,Male,18,58,62,1,Young Explorers
+66,Female,26,55,62,1,Young Explorers
+67,Male,28,44,55,1,Young Explorers
+68,Female,33,74,50,1,Young Explorers
+69,Male,24,51,61,1,Young Explorers
+70,Female,27,64,55,1,Young Explorers
+71,Female,52,60,47,4,High-Value Targets
+72,Male,32,62,43,1,Young Explorers
+73,Male,47,55,47,4,High-Value Targets
+74,Female,54,53,43,4,High-Value Targets
+75,Female,53,70,63,4,High-Value Targets
+76,Female,42,44,64,4,High-Value Targets
+77,Female,36,74,42,1,Young Explorers
+78,Male,54,62,42,4,High-Value Targets
+79,Male,33,68,66,1,Young Explorers
+80,Male,42,50,68,4,High-Value Targets
+81,Female,49,57,57,4,High-Value Targets
+82,Female,30,51,68,1,Young Explorers
+83,Male,37,48,65,1,Young Explorers
+84,Male,43,49,58,4,High-Value Targets
+85,Male,45,56,58,4,High-Value Targets
+86,Male,43,46,60,4,High-Value Targets
+87,Female,41,52,44,4,High-Value Targets
+88,Female,48,48,57,4,High-Value Targets
+89,Female,52,66,67,4,High-Value Targets
+90,Female,44,41,49,4,High-Value Targets
+91,Male,31,44,68,1,Young Explorers
+92,Female,31,68,61,1,Young Explorers
+93,Female,52,58,60,4,High-Value Targets
+94,Female,51,47,45,4,High-Value Targets
+95,Female,48,40,40,4,High-Value Targets
+96,Female,54,61,44,4,High-Value Targets
+97,Female,51,56,48,4,High-Value Targets
+98,Male,51,46,51,4,High-Value Targets
+99,Male,46,64,65,4,High-Value Targets
+100,Male,49,43,53,4,High-Value Targets
+101,Male,39,45,41,4,High-Value Targets
+102,Female,35,70,56,1,Young Explorers
+103,Male,44,58,53,4,High-Value Targets
+104,Female,51,66,65,4,High-Value Targets
+105,Female,40,49,52,4,High-Value Targets
+106,Male,34,65,66,1,Young Explorers
+107,Male,30,58,48,1,Young Explorers
+108,Female,37,42,65,1,Young Explorers
+109,Male,50,52,64,4,High-Value Targets
+110,Male,41,67,54,4,High-Value Targets
+111,Male,41,59,64,4,High-Value Targets
+112,Male,34,67,61,1,Young Explorers
+113,Female,36,47,54,1,Young Explorers
+114,Female,33,40,63,1,Young Explorers
+115,Female,35,42,69,1,Young Explorers
+116,Female,42,52,50,4,High-Value Targets
+117,Female,49,67,55,4,High-Value Targets
+118,Male,44,64,68,4,High-Value Targets
+119,Female,32,72,56,1,Young Explorers
+120,Female,52,45,65,4,High-Value Targets
+121,Female,37,127,36,2,Affluent Moderates
+122,Female,49,113,1,2,Affluent Moderates
+123,Male,45,114,8,2,Affluent Moderates
+124,Male,42,101,49,2,Affluent Moderates
+125,Male,47,114,35,2,Affluent Moderates
+126,Male,39,130,15,2,Affluent Moderates
+127,Female,48,116,47,2,Affluent Moderates
+128,Female,46,90,22,2,Affluent Moderates
+129,Male,53,105,14,2,Affluent Moderates
+130,Female,48,88,26,2,Affluent Moderates
+131,Male,52,89,28,2,Affluent Moderates
+132,Male,34,126,23,2,Affluent Moderates
+133,Male,50,87,14,2,Affluent Moderates
+134,Male,52,116,24,2,Affluent Moderates
+135,Female,38,118,2,2,Affluent Moderates
+136,Male,41,83,45,4,High-Value Targets
+137,Female,50,84,26,2,Affluent Moderates
+138,Female,30,100,14,2,Affluent Moderates
+139,Male,30,70,7,2,Affluent Moderates
+140,Female,44,123,3,2,Affluent Moderates
+141,Female,31,72,47,1,Young Explorers
+142,Male,51,85,23,2,Affluent Moderates
+143,Female,45,126,46,2,Affluent Moderates
+144,Male,54,81,43,4,High-Value Targets
+145,Male,37,85,47,1,Young Explorers
+146,Male,42,93,45,2,Affluent Moderates
+147,Female,50,97,18,2,Affluent Moderates
+148,Female,30,77,38,1,Young Explorers
+149,Male,45,105,35,2,Affluent Moderates
+150,Male,36,77,15,2,Affluent Moderates
+151,Female,54,127,25,2,Affluent Moderates
+152,Male,52,129,37,2,Affluent Moderates
+153,Male,61,119,28,0,Budget-Conscious
+154,Female,65,97,10,0,Budget-Conscious
+155,Female,68,110,39,0,Budget-Conscious
+156,Male,54,133,17,2,Affluent Moderates
+157,Female,63,96,39,0,Budget-Conscious
+158,Female,54,132,22,2,Affluent Moderates
+159,Male,64,86,26,0,Budget-Conscious
+160,Female,66,102,44,0,Budget-Conscious
+161,Male,63,98,25,0,Budget-Conscious
+162,Female,69,82,17,0,Budget-Conscious
+163,Female,54,115,13,2,Affluent Moderates
+164,Female,61,104,20,0,Budget-Conscious
+165,Male,65,75,25,0,Budget-Conscious
+166,Female,65,116,4,0,Budget-Conscious
+167,Male,56,94,10,0,Budget-Conscious
+168,Male,53,135,3,2,Affluent Moderates
+169,Male,50,79,41,4,High-Value Targets
+170,Female,54,125,45,2,Affluent Moderates
+171,Female,59,99,18,0,Budget-Conscious
+172,Male,54,74,47,4,High-Value Targets
+173,Female,53,102,36,2,Affluent Moderates
+174,Male,51,134,47,2,Affluent Moderates
+175,Female,69,87,22,0,Budget-Conscious
+176,Male,59,118,34,0,Budget-Conscious
+177,Female,68,80,47,0,Budget-Conscious
+178,Male,50,95,8,2,Affluent Moderates
+179,Female,54,132,40,2,Affluent Moderates
+180,Male,62,128,49,0,Budget-Conscious
+181,Male,53,96,44,2,Affluent Moderates
+182,Male,65,118,19,0,Budget-Conscious
+183,Female,65,102,42,0,Budget-Conscious
+184,Female,51,70,41,4,High-Value Targets
+185,Male,66,90,37,0,Budget-Conscious
+186,Female,69,124,6,0,Budget-Conscious
+187,Female,61,75,26,0,Budget-Conscious
+188,Female,67,74,34,0,Budget-Conscious
+189,Female,52,72,45,4,High-Value Targets
+190,Male,50,122,6,2,Affluent Moderates
+191,Male,50,92,37,2,Affluent Moderates
+192,Female,68,122,33,0,Budget-Conscious
+193,Female,60,106,22,0,Budget-Conscious
+194,Female,54,86,21,0,Budget-Conscious
+195,Male,61,70,6,0,Budget-Conscious
+196,Male,52,120,6,2,Affluent Moderates
+197,Female,50,114,48,2,Affluent Moderates
+198,Female,50,73,4,2,Affluent Moderates
+199,Female,57,131,30,2,Affluent Moderates
+200,Female,59,134,11,2,Affluent Moderates
